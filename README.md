@@ -28,6 +28,6 @@ A 7,000 Member OGFN project should be able to provide some transparency about wh
 
 And no, this isn't about attacking open-source development. using open-source software is completely fine. The problem starts when there's a lack of transparency about what's actually yours and what's not.
 
-just thought this was worth bringing up. :smile:
+just thought this was worth bringing up.
 
-oh ye btw here is the Aeris Offical Backend & Launcher!
+Aeris files are in this repo.
