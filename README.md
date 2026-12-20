@@ -7,7 +7,7 @@ Public archive of all the OGFN freaks we have discovered.
 WHAT WE KNOW 
 
 So far our team has discovered Project Larp is and will be using Better Reload Backend proof will be attached below.
-We also know that @k6l2 is a racist as he banned an alt of mine when i was putting on an indian accent. He also is very rude and uses vulgar language to his community members and staff, Stating that one of his devs has done "Absolutely fucking nothing and he shouldnt even be devving." This is very unacceptable behaviour whilst owning a project. They also claim "Rune is a money and info stealer." yet they use Rune's open sourced launcher. @k6l2 is not old enough to be on discord or any social medias whatsoever, He is 6 years under the age requirement. He also plans on using an open source gameserver as he was talking about it in voice chat at around 1-2pm GMT, He timed me out shortly after this. 
+We also know that @k6l2 is a racist as he banned an alt of mine when i was putting on an indian accent. He also is very rude and uses vulgar language to his community members and staff, Stating that one of his devs has done "Absolutely fucking nothing and he shouldnt even be devving." This is very unacceptable behaviour whilst owning a project. They also claim "Rune is a money and info stealer." yet they use Rune's open sourced launcher. @k6l2 is not old enough to be on discord or any social medias whatsoever, He is 6 years under the age requirement. He also plans on using an open source gameserver as he was talking about it in voice chat at around 1-2pm GMT, He timed me out shortly after this. Also using opencode to develop but claims he does it himself in **python**... 
 
 
 
